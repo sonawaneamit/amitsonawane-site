@@ -1,5 +1,10 @@
-Agent marks on the workflows and GTM Engineering meta lines, all drawn in #6F6E69 to match the meta text.
+Official brand marks used on the workflows and GTM Engineering pages.
+All files are official SVGs for use on a light background, via svgl.app
+(which hosts official brand vectors). Recolored monochrome versions were replaced.
 
-- grok.svg: official Grok mark, taken from the glyph in https://grok.com/images/favicon.svg
-- chatgpt.svg: official OpenAI Blossom from https://cdn.openai.com/brand/openai-logos.zip (OAI_OpenAI-Blossom_Black.svg)
-- claude.svg, gemini.svg, cursor.svg, copilot.svg: Simple Icons (CC0-1.0), https://simpleicons.org (slugs: claude, googlegemini, cursor, githubcopilot)
+- grok.svg: official Grok mark, svgl.app/library/grok-light.svg (https://grok.com/)
+- chatgpt.svg: official OpenAI Blossom, svgl.app/library/openai.svg (https://openai.com/brand/)
+- claude.svg: official Claude mark, svgl.app/library/claude-ai-icon.svg (https://claude.ai/)
+- gemini.svg: official Google Gemini mark, svgl.app/library/gemini.svg (https://gemini.google.com/)
+- cursor.svg: official Cursor mark, svgl.app/library/cursor_light.svg (https://cursor.com/brand)
+- copilot.svg: official GitHub Copilot mark, svgl.app/library/copilot.svg (https://github.com/features/copilot)
