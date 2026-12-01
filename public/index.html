@@ -29,6 +29,11 @@ button{font-family:inherit}
 .m1{animation-delay:.3s}.m2{animation-delay:.6s}.m3{animation-delay:.9s}.m4{animation-delay:1.2s}.m5{animation-delay:1.5s}.m6{animation-delay:1.8s}.m7{animation-delay:2.1s}
 @media (max-width:760px){.msd{display:none}}
 @media (prefers-reduced-motion:reduce){.draw,.ms{animation:none}}
+article[hidden]{display:none!important}
+.agent-marks{display:inline-flex;align-items:center;gap:6px}
+.agent-marks img{display:block;width:18px;height:18px;flex:none}
+.agent-with-marks{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px}
+@media (max-width:760px){.agent-marks{gap:5px}.agent-with-marks{display:contents}}
 </style>
 
 <style>
@@ -556,8 +561,8 @@ a.btn:hover{filter:brightness(.95)}
         <header style="display: flex; flex-direction: column; gap: 12px">
           <h1 style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">Steal my workflows</h1>
           <p style="margin: 0; font-size: 18px; color: #4A4945; max-width: 720px">The playbooks I run on client work and my own products, written as skill files any AI agent can follow. Each one comes with copy-paste prompts, worked examples, a scoring rubric and helper scripts.</p>
-          <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #6F6E69">
-            <span>19 workflows</span><span>6 themes</span><span>Works with any capable agent</span><span>Free</span>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #6F6E69">
+            <span>19 workflows</span><span>6 themes</span><span class="agent-with-marks">Works with any capable agent<span class="agent-marks" aria-label="Works with Grok, ChatGPT, Claude, Gemini, Cursor and Copilot"><img src="/assets/agents/grok.svg" width="18" height="18" alt="Grok" title="Grok"><img src="/assets/agents/chatgpt.svg" width="18" height="18" alt="ChatGPT" title="ChatGPT"><img src="/assets/agents/claude.svg" width="18" height="18" alt="Claude" title="Claude"><img src="/assets/agents/gemini.svg" width="18" height="18" alt="Gemini" title="Gemini"><img src="/assets/agents/cursor.svg" width="18" height="18" alt="Cursor" title="Cursor"><img src="/assets/agents/copilot.svg" width="18" height="18" alt="GitHub Copilot" title="GitHub Copilot"></span></span><span>Free</span>
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
             <a class="btn" href="/workflows/growth-workflows.zip" download="" style="display: flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; padding: 0 16px; border: 0; border-radius: 6px; background: #0B6E99; color: #FFFFFF; font-size: 15px; font-weight: 600; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download all 19</span></a>
@@ -876,8 +881,8 @@ a.btn:hover{filter:brightness(.95)}
           <h1 style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">GTM Engineering</h1>
           <p style="margin: 0; font-size: 18px; color: #4A4945; max-width: 720px">Fifteen workflows that chain into one go-to-market system: detect signals, enrich, decide who to target, route, reach out, classify replies and learn from the numbers. Written as skill files any AI agent can follow, each with prompts, a working script and example data.</p>
           <p style="margin: 0; font-size: 15px; color: #4A4945; max-width: 720px">They are generic on purpose. To adapt the system to a company, start from its ICP, its sales motion and the data it already has, then build the stages in order.</p>
-          <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #6F6E69">
-            <span>15 workflows</span><span>7 stages</span><span>Works with any capable agent</span><span>Free</span>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #6F6E69">
+            <span>15 workflows</span><span>7 stages</span><span class="agent-with-marks">Works with any capable agent<span class="agent-marks" aria-label="Works with Grok, ChatGPT, Claude, Gemini, Cursor and Copilot"><img src="/assets/agents/grok.svg" width="18" height="18" alt="Grok" title="Grok"><img src="/assets/agents/chatgpt.svg" width="18" height="18" alt="ChatGPT" title="ChatGPT"><img src="/assets/agents/claude.svg" width="18" height="18" alt="Claude" title="Claude"><img src="/assets/agents/gemini.svg" width="18" height="18" alt="Gemini" title="Gemini"><img src="/assets/agents/cursor.svg" width="18" height="18" alt="Cursor" title="Cursor"><img src="/assets/agents/copilot.svg" width="18" height="18" alt="GitHub Copilot" title="GitHub Copilot"></span></span><span>Free</span>
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
             <a class="btn" href="/workflows/gtm-engineering.zip" download="" style="display: flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; padding: 0 16px; border: 0; border-radius: 6px; background: #0B6E99; color: #FFFFFF; font-size: 15px; font-weight: 600; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download all 15</span></a>
