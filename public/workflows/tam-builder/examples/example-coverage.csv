@@ -1,0 +1,6 @@
+segment,universe,excluded,addressable,in_fit,covered,coverage_pct
+CA,1,0,1,1,0,0.0
+DE,1,0,1,0,0,
+GB,1,1,0,0,0,
+US,5,2,3,1,1,100.0
+TOTAL,8,3,5,2,1,50.0

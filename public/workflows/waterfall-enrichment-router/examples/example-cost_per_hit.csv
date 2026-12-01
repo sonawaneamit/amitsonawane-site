@@ -1,0 +1,6 @@
+field,provider,attempts,hits,hit_rate,total_cost,cost_per_hit,avg_confidence,rank_in_field
+email,provider_a,4,2,0.5,0.4,0.2,0.85,1
+email,provider_b,4,3,0.75,1.2,0.4,0.92,2
+email,provider_c,4,4,1.0,3.2,0.8,0.94,3
+phone,provider_b,4,2,0.5,2.0,1.0,0.75,1
+phone,provider_c,4,3,0.75,4.8,1.6,0.88,2

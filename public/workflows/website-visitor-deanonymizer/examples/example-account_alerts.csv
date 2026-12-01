@@ -1,0 +1,3 @@
+company_domain,sessions,intent_score,pages,confidence,on_target_list,owner,tier,alert,reason
+northwind.example.com,2,67.0,/blog > /pricing > /security > /pricing,0.9,yes,ana,A,yes,score at or above threshold on a target account
+harbor.example.org,1,25.0,/pricing,0.8,yes,bo,B,no,score below threshold

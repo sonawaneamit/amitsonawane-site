@@ -1,0 +1,13 @@
+domain,record,status,notes
+try-brand.example.com,mx,pass,
+try-brand.example.com,spf,pass,
+try-brand.example.com,dkim,pass,selector google
+try-brand.example.com,dmarc,pass,policy none
+get-brand.example.com,mx,pass,
+get-brand.example.com,spf,fail,more than one SPF record
+get-brand.example.com,dkim,fail,no DKIM key at the tested selectors
+get-brand.example.com,dmarc,fail,no DMARC record
+brand-hq.example.com,mx,fail,no MX records
+brand-hq.example.com,spf,fail,no SPF record
+brand-hq.example.com,dkim,fail,no DKIM key at the tested selectors
+brand-hq.example.com,dmarc,warn,policy quarantine; no rua reporting address

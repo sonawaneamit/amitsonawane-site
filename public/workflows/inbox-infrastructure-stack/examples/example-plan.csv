@@ -1,0 +1,12 @@
+item,value
+daily_sends_target,200
+per_inbox_daily_cap,30
+inboxes_to_carry_volume,7
+spare_inboxes,2
+inboxes_total,9
+inboxes_per_domain,3
+sending_domains,3
+week_1_cold_sends,0
+week_2_cap_per_inbox,10
+week_3_cap_per_inbox,20
+week_4_cap_per_inbox,30

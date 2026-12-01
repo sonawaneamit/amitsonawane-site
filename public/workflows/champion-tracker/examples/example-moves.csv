@@ -1,0 +1,4 @@
+person_id,name,from_company,to_company,trigger,priority,act_on,source_url,warm_intros
+p1,Ana Ruiz,northwind.example.com,redwood.example.org,moved_to_target_account,high,2026-02-04,https://example.com/profile/p1,Dana (customer) (strength 3); Lee (advisor) (strength 1)
+p3,Jo Park,tidewater.example.net,summit.example.com,moved_to_target_account,medium,2026-02-09,https://example.com/profile/p3,Mo (customer) (strength 2)
+p2,Sam Lee,harbor.example.org,harbor.example.org,same_company_new_role,low,2026-02-07,https://example.com/profile/p2,

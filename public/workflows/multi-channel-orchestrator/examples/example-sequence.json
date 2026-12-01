@@ -1,0 +1,9 @@
+{"steps": [
+   {"step": 1, "day": 0, "channel": "email"},
+   {"step": 2, "day": 2, "channel": "linkedin"},
+   {"step": 3, "day": 5, "channel": "call"},
+   {"step": 4, "day": 9, "channel": "email"}
+ ],
+ "daily_caps": {"email": 100, "linkedin": 1, "call": 30},
+ "stop_events": ["replied", "bounced", "opt_out", "meeting_booked"],
+ "account_hold_events": ["meeting_booked", "opportunity_open"]}

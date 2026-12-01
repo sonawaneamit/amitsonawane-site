@@ -1,0 +1,9 @@
+touch_id,date,account_domain,channel,campaign,cost
+t1,2025-12-02,northwind.example.com,email,q4-outbound,0.40
+t2,2025-12-09,northwind.example.com,linkedin,q4-outbound,0.00
+t3,2025-12-18,northwind.example.com,webinar,jan-webinar,12.00
+t3,2025-12-18,northwind.example.com,webinar,jan-webinar,12.00
+t4,2025-12-05,harbor.example.org,ad_click,paid-search,6.50
+t5,2026-01-04,harbor.example.org,email,q4-outbound,0.40
+t6,2025-11-20,tidewater.example.net,email,q4-outbound,0.40
+t7,2026-01-02,bluefin.example.com,email,q4-outbound,0.40

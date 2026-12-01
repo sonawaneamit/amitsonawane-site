@@ -1,0 +1,5 @@
+person_id,current_company,current_title,observed_date,source_url
+p1,redwood.example.org,VP Operations,2026-01-05,https://example.com/profile/p1
+p2,harbor.example.org,Managing Partner,2026-01-08,https://example.com/profile/p2
+p3,summit.example.com,Controller,2026-01-10,https://example.com/profile/p3
+p4,oakline.example.org,CFO,2026-01-11,https://example.com/profile/p4

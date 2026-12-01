@@ -1,0 +1,9 @@
+reply_id,label,confidence,return_date,route
+r1,interested,0.8,,#gtm-hot-replies
+r2,out_of_office,0.95,2026-01-26,snooze until return date
+r3,opt_out,0.95,,suppress now
+r4,not_interested,0.8,,close sequence
+r5,wrong_person,0.8,,fix CRM contact
+r6,bounce,0.95,,mark invalid
+r7,out_of_office,0.95,2026-02-03,snooze until return date
+r8,unknown,0.3,,#gtm-review

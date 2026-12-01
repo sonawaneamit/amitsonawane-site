@@ -1,0 +1,5 @@
+person_id,name,last_known_company,last_known_title,relationship,do_not_contact
+p1,Ana Ruiz,northwind.example.com,Operations Lead,champion,
+p2,Sam Lee,harbor.example.org,Partner,buyer,
+p3,Jo Park,tidewater.example.net,Owner,user,
+p4,Kim Doyle,bluefin.example.com,Controller,champion,yes

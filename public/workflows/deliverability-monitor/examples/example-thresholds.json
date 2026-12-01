@@ -1,0 +1,6 @@
+{"window_days": 7,
+ "min_sent": 50,
+ "bounce_warn": 0.02,
+ "bounce_pause": 0.05,
+ "complaint_warn": 0.001,
+ "complaint_pause": 0.003}

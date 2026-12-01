@@ -1,0 +1,20 @@
+{
+ "try-brand.example.com": {
+  "mx": ["1 smtp.mailhost.example."],
+  "txt": ["v=spf1 include:_spf.mailhost.example ~all"],
+  "dmarc": ["v=DMARC1; p=none; rua=mailto:dmarc@brand.example.com"],
+  "dkim": {"google": ["v=DKIM1; k=rsa; p=MIIBIjANBgkq"]}
+ },
+ "get-brand.example.com": {
+  "mx": ["1 smtp.mailhost.example."],
+  "txt": ["v=spf1 include:_spf.mailhost.example ~all", "v=spf1 include:other.example ~all"],
+  "dmarc": [],
+  "dkim": {"google": []}
+ },
+ "brand-hq.example.com": {
+  "mx": [],
+  "txt": [],
+  "dmarc": ["v=DMARC1; p=quarantine"],
+  "dkim": {"google": []}
+ }
+}

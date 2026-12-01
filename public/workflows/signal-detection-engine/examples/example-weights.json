@@ -1,0 +1,10 @@
+{"window_days": 90,
+ "max_events_per_type": 3,
+ "signals": {
+   "champion_job_change": {"points": 30, "half_life_days": 45},
+   "funding_round":       {"points": 20, "half_life_days": 60},
+   "hiring_relevant_role":{"points": 15, "half_life_days": 30},
+   "pricing_page_visit":  {"points": 25, "half_life_days": 7},
+   "competitor_mention":  {"points": 10, "half_life_days": 30}
+ },
+ "tiers": {"hot": 35, "warm": 20}}

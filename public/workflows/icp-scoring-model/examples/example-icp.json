@@ -1,0 +1,9 @@
+{"version": "example-1",
+ "rules": [
+  {"name": "size_fit", "column": "employees", "op": "between", "value": [20, 500], "points": 25},
+  {"name": "industry_fit", "column": "industry", "op": "in", "value": ["accounting", "legal"], "points": 25},
+  {"name": "region_fit", "column": "country", "op": "in", "value": ["US", "CA", "GB"], "points": 10},
+  {"name": "uses_crm", "column": "tools", "op": "contains_any", "value": ["hubspot", "salesforce"], "points": 20},
+  {"name": "hiring_ops", "column": "signal", "op": "not_empty", "points": 20}
+ ],
+ "tiers": {"A": 70, "B": 40}}

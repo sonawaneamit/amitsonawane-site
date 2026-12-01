@@ -1,0 +1,4 @@
+connector,company_domain,strength
+Dana (customer),redwood.example.org,3
+Lee (advisor),redwood.example.org,1
+Mo (customer),summit.example.com,2

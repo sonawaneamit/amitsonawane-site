@@ -1,0 +1,10 @@
+{"business_hours": {"start": 9, "end": 17, "days": [0, 1, 2, 3, 4]},
+ "sla_minutes": {"A": 15, "B": 60, "C": 240},
+ "pools": {"na": ["ana", "bo"], "emea": ["cy"], "general": ["ana", "bo", "cy"]},
+ "territories": [
+   {"name": "north_america", "match": {"country": ["US", "CA"]}, "pool": "na"},
+   {"name": "europe", "match": {"country": ["GB", "DE", "FR", "PT"]}, "pool": "emea"}
+ ],
+ "default_pool": "general",
+ "away": {"bo": ["2026-01-13", "2026-01-13"]},
+ "max_open": {"ana": 20, "bo": 20, "cy": 20}}

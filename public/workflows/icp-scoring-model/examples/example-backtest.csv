@@ -1,0 +1,9 @@
+kind,name,accounts,wins,win_rate_pct,other_accounts,other_wins,other_win_rate_pct,lift
+tier,A,7,5,71.4,,,,
+tier,B,1,0,0.0,,,,
+tier,C,4,0,0.0,,,,
+rule,size_fit,10,5,50.0,2,0,0.0,
+rule,industry_fit,9,5,55.6,3,0,0.0,
+rule,region_fit,11,5,45.5,1,0,0.0,
+rule,uses_crm,7,5,71.4,5,0,0.0,
+rule,hiring_ops,4,4,100.0,8,1,12.5,8.0

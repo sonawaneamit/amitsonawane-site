@@ -1,0 +1,11 @@
+accuracy: 7/8 = 88%
+label, precision, recall (counts)
+bounce, 1.00, 1.00 (predicted 1, true 1)
+interested, 1.00, 0.50 (predicted 1, true 2)
+not_interested, 1.00, 1.00 (predicted 1, true 1)
+opt_out, 1.00, 1.00 (predicted 1, true 1)
+out_of_office, 1.00, 1.00 (predicted 2, true 2)
+unknown, 0.00, n/a (predicted 1, true 0)
+wrong_person, 1.00, 1.00 (predicted 1, true 1)
+misses:
+  r8: predicted unknown, true interested

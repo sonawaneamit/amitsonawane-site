@@ -1,0 +1,6 @@
+EXAMPLE DATA. Invented annual report excerpt for Example Co.
+
+Item 1. Business. Example Co provides workflow software for mid-sized professional firms.
+Item 7. Management's Discussion. Net revenue increased 12% compared to the prior year,
+driven by growth in our subscription products. We continue to invest in automation
+and expect operating expenses to grow faster than revenue in the coming year.

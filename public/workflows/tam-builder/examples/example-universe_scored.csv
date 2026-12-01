@@ -1,0 +1,9 @@
+domain,name,industry,country,employees,lookalike_score,is_seed
+bluefin.example.com,Bluefin,accounting,US,100,0.74,
+rivalco.example.net,Rivalco,accounting,US,110,0.74,
+northwind.example.com,Northwind,accounting,US,120,0.722,yes
+oakline.example.org,Oakline,accounting,CA,80,0.61,
+pinecrest.example.net,Pinecrest,accounting,US,12,0.417,
+cedar.example.net,Cedar,legal,GB,70,0.416,
+lakeside.example.org,Lakeside,logistics,DE,200,0.2,
+redwood.example.org,Redwood,retail,US,900,0.167,

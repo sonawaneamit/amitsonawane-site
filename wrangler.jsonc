@@ -14,5 +14,14 @@
     "FROM_ADDRESS": "forms@amitsonawane.com"
   },
   // TURNSTILE_SECRET is a secret set in the Cloudflare dashboard, never in this file.
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Required by `npx wrangler preview` on non-main Workers Builds.
+  // This block is ignored by `npx wrangler deploy` on main, so it does not change production.
+  "previews": {
+    "vars": {
+      "TO_ADDRESS": "amitvsonawane@gmail.com",
+      "FROM_ADDRESS": "forms@amitsonawane.com"
+    },
+    "send_email": [{ "name": "EMAIL" }]
+  }
 }
