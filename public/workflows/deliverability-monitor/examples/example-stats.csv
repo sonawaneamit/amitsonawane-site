@@ -1,0 +1,11 @@
+date,domain,inbox,sent,bounced,complaints,replies
+2026-01-12,try-brand.example.com,ana@try-brand.example.com,30,0,0,2
+2026-01-13,try-brand.example.com,ana@try-brand.example.com,30,1,0,1
+2026-01-14,try-brand.example.com,ana@try-brand.example.com,30,0,0,2
+2026-01-12,try-brand.example.com,bo@try-brand.example.com,30,1,0,1
+2026-01-13,try-brand.example.com,bo@try-brand.example.com,30,1,0,0
+2026-01-14,try-brand.example.com,bo@try-brand.example.com,30,2,0,1
+2026-01-12,get-brand.example.com,cy@get-brand.example.com,30,3,0,0
+2026-01-13,get-brand.example.com,cy@get-brand.example.com,30,4,1,0
+2026-01-14,get-brand.example.com,cy@get-brand.example.com,30,3,0,0
+2026-01-14,get-brand.example.com,di@get-brand.example.com,20,0,0,1

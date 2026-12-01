@@ -1,0 +1,5 @@
+split health: control 270 (expected 270), b 270 (expected 270), holdout 60 (expected 60)
+split check p = 1.0000: PASS
+
+b vs control: 10.37% (28/270) vs 5.19% (14/270); difference +5.19 points, 95% interval +0.69 to +9.68; p = 0.024
+all treated vs holdout: 7.78% (42/540) vs 3.33% (2/60); difference +4.44 points, 95% interval -0.63 to +9.52; p = 0.210

@@ -1,0 +1,13 @@
+account_id,domain,industry,employees,country,tools,signal,won,icp_score,icp_tier,icp_matched
+a01,northwind.example.com,accounting,120,US,hubspot,Hiring ops lead,1,100,A,size_fit industry_fit region_fit uses_crm hiring_ops
+a03,tidewater.example.net,legal,80,GB,hubspot,Hiring ops lead,1,100,A,size_fit industry_fit region_fit uses_crm hiring_ops
+a07,summit.example.com,legal,60,US,salesforce,Hiring ops lead,1,100,A,size_fit industry_fit region_fit uses_crm hiring_ops
+a11,oakline.example.org,accounting,70,CA,salesforce,Hiring ops lead,1,100,A,size_fit industry_fit region_fit uses_crm hiring_ops
+a02,harbor.example.org,accounting,45,US,salesforce,,1,80,A,size_fit industry_fit region_fit uses_crm
+a04,bluefin.example.com,accounting,300,CA,hubspot,,0,80,A,size_fit industry_fit region_fit uses_crm
+a09,pinecrest.example.net,accounting,150,US,hubspot,,0,80,A,size_fit industry_fit region_fit uses_crm
+a10,ironbridge.example.com,legal,30,GB,none,,0,60,B,size_fit industry_fit region_fit
+a06,cedar.example.net,accounting,15,US,none,,0,35,C,industry_fit region_fit
+a12,silverton.example.net,retail,40,US,none,,0,35,C,size_fit region_fit
+a08,lakeside.example.org,logistics,200,DE,none,,0,25,C,size_fit
+a05,redwood.example.org,retail,900,US,none,,0,10,C,region_fit

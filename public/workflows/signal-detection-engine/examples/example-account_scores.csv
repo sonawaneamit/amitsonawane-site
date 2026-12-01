@@ -1,0 +1,4 @@
+account_domain,score,tier,top_signals,newest_event_date,event_count
+northwind.example.com,38.8,hot,champion_job_change (2026-01-08); hiring_relevant_role (2026-01-05),2026-01-08,2
+harbor.example.org,34.7,warm,pricing_page_visit (2026-01-14); funding_round (2025-12-02),2026-01-14,2
+bluefin.example.com,20.5,warm,pricing_page_visit (2026-01-13),2026-01-13,1

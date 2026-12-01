@@ -1,0 +1,9 @@
+contact_id,name,email,company,title,last_activity,last_verified,dup_of,dup_reason
+c1,Ana Ruiz,ana@northwind.example.com,Northwind Inc.,Operations Lead,2026-01-10,2026-01-02,,
+c2,Ana Ruiz,ANA@northwind.example.com,Northwind,Ops Lead,2025-08-01,,c1,same_email
+c3,Samuel Lee,sam@harbor.example.org,Harbor LLC,Partner,2025-11-15,2025-11-15,,
+c4,Samuel Lee,slee@harbor.example.org,Harbor,Partner,2025-06-01,,c3,name_match_same_domain (review)
+c5,Jo Park,jopark.consulting@gmail.com,Tidewater Ltd,Owner,2025-05-20,2025-05-20,,
+c6,Kim Doyle,kim@mail.bluefin.example.com,,Controller,2025-12-20,,,
+c7,Info,info@northwind.example.com,Northwind,,2025-12-01,,,
+c8,Lee Kim,lee@unknown.example.net,Redwood Group,Director,2024-10-01,,,

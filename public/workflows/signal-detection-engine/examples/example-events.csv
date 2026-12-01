@@ -1,0 +1,8 @@
+account_domain,signal_type,event_date,source_url,detail
+northwind.example.com,champion_job_change,2026-01-08,https://example.com/post/1,Former user now VP Operations
+northwind.example.com,hiring_relevant_role,2026-01-05,https://example.com/jobs/11,Hiring a revenue operations lead
+northwind.example.com,hiring_relevant_role,2026-01-05,https://example.com/jobs/11,Hiring a revenue operations lead
+harbor.example.org,funding_round,2025-12-02,https://example.com/news/7,Seed round announced
+harbor.example.org,pricing_page_visit,2026-01-14,,Two visits from one office network
+tidewater.example.net,competitor_mention,2025-10-01,https://example.com/post/9,Asked for alternatives in a public thread
+bluefin.example.com,pricing_page_visit,2026-01-13,,Three page views in one session

@@ -1,0 +1,10 @@
+record_id,field,provider,value,confidence,cost
+r1,email,provider_a,ana@northwind.example.com,0.9,0.10
+r2,email,provider_a,,,0.10
+r2,email,provider_b,sam@harbor.example.org,0.9,0.30
+r3,email,provider_a,jo@tidewater.example.net,0.55,0.10
+r3,email,provider_b,,,0.30
+r3,email,provider_c,,,0.80
+r4,email,provider_a,,,0.10
+r4,email,provider_b,,,0.30
+r4,email,provider_c,,,0.80

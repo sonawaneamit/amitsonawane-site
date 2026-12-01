@@ -1,0 +1,4 @@
+opp_id,account_domain,amount,touches_in_window,first_touch,last_touch,meeting_sourced,path
+o1,northwind.example.com,24000,3,q4-outbound,jan-webinar,jan-webinar,email:q4-outbound > linkedin:q4-outbound > webinar:jan-webinar
+o2,harbor.example.org,18000,2,paid-search,q4-outbound,q4-outbound,ad_click:paid-search > email:q4-outbound
+o3,redwood.example.org,30000,0,untracked,untracked,untracked,

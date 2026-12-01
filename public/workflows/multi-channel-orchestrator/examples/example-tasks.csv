@@ -1,0 +1,7 @@
+prospect_id,name,channel,step,due_date,status,detail
+p1,Ana Ruiz,linkedin,2,2026-01-15,task,human task
+p2,Sam Lee,,,,suppressed,meeting_booked on any channel
+p3,Jo Park,call,3,2026-01-15,task,human task
+p4,Kim Doyle,,,,suppressed,replied on any channel
+p5,Lee Kim,,,,suppressed,account hold: meeting_booked with another contact
+p6,Dana Moss,,,,suppressed,opt_out on any channel stops all channels

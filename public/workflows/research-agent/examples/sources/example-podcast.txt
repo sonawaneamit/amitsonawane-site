@@ -1,0 +1,5 @@
+EXAMPLE DATA. Invented transcript excerpt.
+
+HOST: What changed this year?
+GUEST (VP Operations, Example Co): We stopped treating onboarding as a project and started treating
+it as a product. That meant measuring time to first value for every new customer.

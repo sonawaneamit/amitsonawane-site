@@ -1,0 +1,7 @@
+scope,name,sent,bounce_rate_pct,complaint_rate_pct,reply_rate_pct,status,action
+inbox,ana@try-brand.example.com,90,1.11,0.0,5.56,ok,
+inbox,bo@try-brand.example.com,90,4.44,0.0,2.22,warn,watch and check the list
+inbox,cy@get-brand.example.com,90,11.11,1.11,0.0,pause,pause now
+inbox,di@get-brand.example.com,20,0.0,0.0,5.0,low_volume,
+domain,get-brand.example.com,110,9.09,0.91,0.91,pause,pause now
+domain,try-brand.example.com,180,2.78,0.0,3.89,warn,watch and check the list

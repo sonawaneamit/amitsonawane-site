@@ -1,0 +1,5 @@
+campaign,touches,cost,opps_first_touch,opps_last_touch,opps_meeting_sourced,pipeline_meeting_sourced,cost_per_opp_meeting_sourced
+jan-webinar,1,12.0,0,1,1,24000.0,12.0
+paid-search,1,6.5,1,0,0,0,
+q4-outbound,5,1.6,1,1,1,18000.0,1.6
+untracked,0,0,1,1,1,30000.0,

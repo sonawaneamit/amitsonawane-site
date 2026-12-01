@@ -1,0 +1,2 @@
+baseline 0.050, smallest effect 0.020 (to 0.070), alpha 0.05, power 0.8
+people needed per arm: 2210

@@ -1,0 +1,5 @@
+{"claim_id": "c1", "claim": "Revenue grew 12% year over year", "source_file": "example-10k.txt", "quote": "Net revenue increased 12% compared to the prior year"}
+{"claim_id": "c2", "claim": "Operating expenses will grow faster than revenue next year", "source_file": "example-10k.txt", "quote": "expect operating expenses to grow faster than revenue in the coming year"}
+{"claim_id": "c3", "claim": "Revenue grew 15% year over year", "source_file": "example-10k.txt", "quote": "Net revenue increased 12% compared to the prior year"}
+{"claim_id": "c4", "claim": "Their VP Operations treats onboarding as a product", "source_file": "example-podcast.txt", "quote": "we treat onboarding like a product"}
+{"claim_id": "c5", "claim": "They are hiring in revenue operations", "source_file": "example-news.txt", "quote": "Revenue Operations Manager"}

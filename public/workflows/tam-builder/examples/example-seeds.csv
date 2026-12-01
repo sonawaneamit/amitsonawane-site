@@ -1,0 +1,5 @@
+domain,industry,country,employees
+northwind.example.com,accounting,US,120
+harbor.example.org,accounting,US,60
+tidewater.example.net,legal,GB,90
+summit.example.com,accounting,CA,150

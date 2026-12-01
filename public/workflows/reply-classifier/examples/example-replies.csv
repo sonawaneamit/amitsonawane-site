@@ -1,0 +1,9 @@
+reply_id,subject,body,true_label
+r1,Re: quick question,"Thanks for reaching out. I am interested, can you send more detail and pricing?",interested
+r2,Automatic reply: quick question,"I am out of the office and will be back on January 26. For urgent matters contact the front desk.",out_of_office
+r3,Re: quick question,"Please remove me from your list.",opt_out
+r4,Re: quick question,"Not interested, thanks.",not_interested
+r5,Re: quick question,"I am not the right person. Try Dana Moss, I am looping her in.",wrong_person
+r6,Undeliverable: quick question,"Delivery Status Notification (Failure) address not found",bounce
+r7,Re: quick question,"Out of office until 2026-02-03, limited access to email.",out_of_office
+r8,Re: quick question,"Maybe in Q2, we are mid-migration right now. Keep in touch.",interested

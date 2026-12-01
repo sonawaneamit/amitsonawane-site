@@ -1,0 +1,8 @@
+lead_id,owner,sla_due,first_response_at,status,minutes_over_or_under
+L1,ana,2026-01-12T09:45,2026-01-12T09:41,met,-4
+L2,bo,2026-01-13T09:50,2026-01-12T17:20,met,-990
+L3,cy,2026-01-13T09:15,2026-01-13T09:10,met,-5
+L4,ana,2026-01-13T14:05,,breached,2755
+L5,ana,2026-01-13T11:35,,breached,2905
+L6,cy,2026-01-14T10:00,2026-01-14T09:30,met,-30
+L7,ana,2026-01-13T13:00,2026-01-13T12:10,met,-50

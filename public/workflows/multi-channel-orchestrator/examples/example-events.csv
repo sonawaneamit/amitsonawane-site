@@ -1,0 +1,12 @@
+prospect_id,account_domain,date,type,detail
+p1,northwind.example.com,2026-01-13,step_done,1
+p2,harbor.example.org,2026-01-13,step_done,1
+p2,harbor.example.org,2026-01-14,meeting_booked,
+p3,tidewater.example.net,2026-01-10,step_done,1
+p3,tidewater.example.net,2026-01-12,step_done,2
+p4,bluefin.example.com,2026-01-14,step_done,1
+p4,bluefin.example.com,2026-01-14,replied,
+p6,redwood.example.org,2026-01-06,step_done,1
+p6,redwood.example.org,2026-01-08,step_done,2
+p6,redwood.example.org,2026-01-11,step_done,3
+p6,redwood.example.org,2026-01-12,opt_out,

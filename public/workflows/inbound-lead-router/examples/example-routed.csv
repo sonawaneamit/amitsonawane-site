@@ -1,0 +1,8 @@
+lead_id,created_at,icp_tier,territory,pool,owner,reason,sla_minutes,sla_due
+L1,2026-01-12T09:30,A,north_america,na,ana,"territory north_america, round-robin in na",15,2026-01-12T09:45
+L2,2026-01-12T16:50,B,north_america,na,bo,"territory north_america, round-robin in na",60,2026-01-13T09:50
+L3,2026-01-12T22:15,A,europe,emea,cy,"territory europe, round-robin in emea",15,2026-01-13T09:15
+L4,2026-01-13T10:05,C,default,general,ana,"territory default, round-robin in general",240,2026-01-13T14:05
+L5,2026-01-13T11:20,A,north_america,na,ana,"territory north_america, round-robin in na",15,2026-01-13T11:35
+L6,2026-01-14T08:00,B,europe,emea,cy,"territory europe, round-robin in emea",60,2026-01-14T10:00
+L7,2026-01-13T12:00,B,north_america,na,ana,"territory north_america, round-robin in na",60,2026-01-13T13:00

@@ -1,0 +1,5 @@
+account_id,name,domain
+acc1,Northwind Inc.,northwind.example.com
+acc2,Harbor LLC,harbor.example.org
+acc3,Bluefin Co,bluefin.example.com
+acc4,Tidewater Ltd,tidewater.example.net

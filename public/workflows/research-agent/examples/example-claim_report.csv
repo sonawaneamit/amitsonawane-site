@@ -1,0 +1,6 @@
+claim_id,status,notes
+c1,verified,
+c2,verified,
+c3,number_not_in_quote,not in quote: 15
+c4,quote_not_found,quote is not in the saved source
+c5,missing_source,example-news.txt

@@ -109,6 +109,10 @@ a.btn:hover{filter:brightness(.95)}
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6F6E69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg>
         <span>Steal my workflows</span>
       </button>
+      <button data-go="gtm" class="nv" style="display:flex;align-items:center;gap:10px;min-height:40px;padding:0 8px;border:0;border-radius:5px;background:;color:#37352F;font-size:14px;font-weight:500;text-align:left;cursor:pointer">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6F6E69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2" /><circle cx="5" cy="18" r="2" /><circle cx="19" cy="12" r="2" /><path d="M7 6h4a3 3 0 0 1 3 3v0a3 3 0 0 0 3 3h0" /><path d="M7 18h4a3 3 0 0 0 3-3v0a3 3 0 0 1 3-3h0" /></svg>
+        <span>GTM engineering</span>
+      </button>
       <button data-go="about" class="nv" style="display:flex;align-items:center;gap:10px;min-height:40px;padding:0 8px;border:0;border-radius:5px;background:;color:#37352F;font-size:14px;font-weight:500;text-align:left;cursor:pointer">
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6F6E69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c2-9 7-14 16-16-2 9-7 14-16 16z" /><path d="M9 15l-3-1" /><path d="M10 18l-1-3" /></svg>
         <span>Trajectory</span>
@@ -560,6 +564,15 @@ a.btn:hover{filter:brightness(.95)}
           </div>
         </header>
 
+        <section aria-label="GTM Engineering" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 18px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+          <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 2px">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">NEW SECTION</div>
+            <div style="font-size: 16px; font-weight: 600">GTM Engineering: 15 workflows that chain into one system</div>
+            <div style="font-size: 14px; color: #4A4945">Signals, enrichment, ICP and TAM, routing, outreach infrastructure, reply classification, attribution and experiments.</div>
+          </div>
+          <a class="btn" href="#gtm" data-go="gtm" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 14px; font-weight: 500; text-decoration: none">Open GTM Engineering</a>
+        </section>
+
         <section aria-label="How to use" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0; border: 1px solid #E9E9E7; border-radius: 8px; overflow: hidden">
           <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E9E9E7">
             <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STEP 1</div>
@@ -856,6 +869,298 @@ a.btn:hover{filter:brightness(.95)}
       </div>
     </section>
 
+    <section hidden data-page="gtm">
+      <div style="max-width: 920px; margin: 0 auto; padding: 56px 24px 96px; display: flex; flex-direction: column; gap: 32px">
+        <header style="display: flex; flex-direction: column; gap: 12px">
+          <a href="#flows" data-go="flows" class="back">← Steal my workflows</a>
+          <h1 style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">GTM Engineering</h1>
+          <p style="margin: 0; font-size: 18px; color: #4A4945; max-width: 720px">Fifteen workflows that chain into one go-to-market system: detect signals, enrich, decide who to target, route, reach out, classify replies and learn from the numbers. Written as skill files any AI agent can follow, each with prompts, a working script and example data.</p>
+          <p style="margin: 0; font-size: 15px; color: #4A4945; max-width: 720px">They are generic on purpose. To adapt the system to a company, start from its ICP, its sales motion and the data it already has, then build the stages in order.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #6F6E69">
+            <span>15 workflows</span><span>7 stages</span><span>Works with any capable agent</span><span>Free</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
+            <a class="btn" href="/workflows/gtm-engineering.zip" download="" style="display: flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; padding: 0 16px; border: 0; border-radius: 6px; background: #0B6E99; color: #FFFFFF; font-size: 15px; font-weight: 600; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download all 15</span></a>
+            <a class="btn" href="/workflows/gtm-engineering/README.md" download="gtm-engineering-system-map.md" style="display: flex; align-items: center; min-height: 44px; text-decoration: none; padding: 0 16px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 15px; font-weight: 500; cursor: pointer">System map (.md)</a>
+          </div>
+        </header>
+
+        <section aria-label="How the workflows chain" style="display: flex; flex-direction: column; gap: 12px">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 600">How they chain into one system</h2>
+          <p style="margin: 0; font-size: 14px; color: #4A4945">One account table, one contact table and one event log sit under every stage, so the output of one workflow is the input of the next.</p>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0; border: 1px solid #E9E9E7; border-bottom: 0; border-radius: 8px; overflow: hidden">
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E9E9E7; border-right: 1px solid #E9E9E7;">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STAGE 1</div>
+            <div style="font-size: 15px; font-weight: 600">Detect</div>
+            <div style="font-size: 13px; color: #4A4945">Who is worth talking to now, and why</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px"><a href="#gtm" data-scroll="gtm-signal-detection-engine" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Signal Detection Engine</a><a href="#gtm" data-scroll="gtm-champion-tracker" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Champion Tracker</a><a href="#gtm" data-scroll="gtm-website-visitor-deanonymizer" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Website Visitor De-anonymizer</a></div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E9E9E7; border-right: 1px solid #E9E9E7;">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STAGE 2</div>
+            <div style="font-size: 15px; font-weight: 600">Enrich</div>
+            <div style="font-size: 13px; color: #4A4945">Turn a domain into a usable, true record</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px"><a href="#gtm" data-scroll="gtm-waterfall-enrichment-router" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Waterfall Enrichment Router</a><a href="#gtm" data-scroll="gtm-crm-hygiene-pipeline" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">CRM Hygiene Pipeline</a><a href="#gtm" data-scroll="gtm-research-agent" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Research Agent</a></div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E9E9E7; border-right: 1px solid #E9E9E7;">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STAGE 3</div>
+            <div style="font-size: 15px; font-weight: 600">Decide who</div>
+            <div style="font-size: 13px; color: #4A4945">Say who you are for, with numbers</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px"><a href="#gtm" data-scroll="gtm-icp-scoring-model" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">ICP Scoring Model</a><a href="#gtm" data-scroll="gtm-tam-builder" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">TAM Builder</a></div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E9E9E7; border-right: 1px solid #E9E9E7;">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STAGE 4</div>
+            <div style="font-size: 15px; font-weight: 600">Route</div>
+            <div style="font-size: 13px; color: #4A4945">Right owner, fast, on a clock</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px"><a href="#gtm" data-scroll="gtm-inbound-lead-router" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Inbound Lead Router</a></div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E9E9E7; border-right: 1px solid #E9E9E7;">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STAGE 5</div>
+            <div style="font-size: 15px; font-weight: 600">Reach</div>
+            <div style="font-size: 13px; color: #4A4945">Send without burning your reputation</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px"><a href="#gtm" data-scroll="gtm-inbox-infrastructure-stack" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Inbox Infrastructure Stack</a><a href="#gtm" data-scroll="gtm-multi-channel-orchestrator" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Multi-Channel Orchestrator</a><a href="#gtm" data-scroll="gtm-deliverability-monitor" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Deliverability Monitor</a></div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E9E9E7; border-right: 1px solid #E9E9E7;">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STAGE 6</div>
+            <div style="font-size: 15px; font-weight: 600">Classify</div>
+            <div style="font-size: 13px; color: #4A4945">Read every reply in minutes</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px"><a href="#gtm" data-scroll="gtm-reply-classifier" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Reply Classifier</a></div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid #E9E9E7;">
+            <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">STAGE 7</div>
+            <div style="font-size: 15px; font-weight: 600">Learn</div>
+            <div style="font-size: 13px; color: #4A4945">Find out what actually worked</div>
+            <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px"><a href="#gtm" data-scroll="gtm-attribution-ledger" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Attribution Ledger</a><a href="#gtm" data-scroll="gtm-experiment-harness" style="font-size: 13px; color: #37352F; text-decoration: none; border-bottom: 1px solid #D5D4D0; align-self: flex-start">Experiment Harness</a></div>
+          </div>
+          </div>
+        </section>
+
+        <section aria-label="Principles" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border: 1px solid #E9E9E7; border-radius: 8px; overflow: hidden">
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E9E9E7">
+            <div style="font-size: 15px; font-weight: 600">Every score is backtested</div>
+            <div style="font-size: 13px; color: #4A4945">Weights come from won and lost deals, shown with counts, and change in writing.</div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E9E9E7">
+            <div style="font-size: 15px; font-weight: 600">Every value has a source and a confidence</div>
+            <div style="font-size: 13px; color: #4A4945">Data is cheap. Knowing how far to trust it, and what to do when you cannot, is the work.</div>
+          </div>
+          <div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid #E9E9E7">
+            <div style="font-size: 15px; font-weight: 600">Every send has a stop rule</div>
+            <div style="font-size: 13px; color: #4A4945">Replies, bounces, opt-outs and meetings stop the next touch on every channel, and a person approves what goes out.</div>
+          </div>
+        </section>
+
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 600">The fifteen workflows</h2>
+          <p style="margin: 0; font-size: 14px; color: #4A4945">Each download is a folder: <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px">SKILL.md</span>, prompts, a script and examples. Attach the skill file to any agent, then run prompt 1.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px">
+            <article id="gtm-signal-detection-engine" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">1 Detect</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">01</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Signal Detection Engine</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Watch job changes, funding and hiring for the accounts you care about, send each event into one log through webhooks, score the signals with decay, and tell sales which accounts to act on today and why.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/signal-detection-engine.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/signal-detection-engine/SKILL.md" download="signal-detection-engine-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-waterfall-enrichment-router" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">2 Enrich</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">02</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Waterfall Enrichment Router</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Fill missing emails, phones, titles and company facts by trying data providers in order, stopping at the first answer you trust, tracking cost per hit for each provider, and attaching a confidence score to every value.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/waterfall-enrichment-router.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/waterfall-enrichment-router/SKILL.md" download="waterfall-enrichment-router-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-inbox-infrastructure-stack" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">5 Reach</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">03</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Inbox Infrastructure Stack</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Plan and set up the sending side of outbound: separate sending domains, inboxes spread across them, SPF, DKIM and DMARC, a slow warmup, and placement tests before a single real prospect gets an email.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/inbox-infrastructure-stack.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/inbox-infrastructure-stack/SKILL.md" download="inbox-infrastructure-stack-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-icp-scoring-model" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">3 Decide who</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">04</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">ICP Scoring Model</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Score every account on firmographic fit and technology fit with weights you can read, then backtest the score against your closed-won and closed-lost deals so the weights come from evidence and not opinion.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/icp-scoring-model.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/icp-scoring-model/SKILL.md" download="icp-scoring-model-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-crm-hygiene-pipeline" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">2 Enrich</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">05</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">CRM Hygiene Pipeline</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Keep the CRM trustworthy by merging duplicates with clear survivor rules, matching every lead to the right account, and decaying records that nobody has verified or touched, on a schedule, with a log of every change.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/crm-hygiene-pipeline.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/crm-hygiene-pipeline/SKILL.md" download="crm-hygiene-pipeline-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-inbound-lead-router" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">4 Route</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">06</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Inbound Lead Router</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Assign every inbound lead to the right owner in seconds using territory rules and round-robin with capacity, start an SLA timer from the moment the lead arrives, and escalate when the first response is late.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/inbound-lead-router.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/inbound-lead-router/SKILL.md" download="inbound-lead-router-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-reply-classifier" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">6 Classify</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">07</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Reply Classifier</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Read every reply to your outreach, tag the intent, pull the return date out of out-of-office messages, and route each reply to the right place in Slack and the CRM, with a human check on anything the classifier is unsure about.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/reply-classifier.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/reply-classifier/SKILL.md" download="reply-classifier-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-website-visitor-deanonymizer" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">1 Detect</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">08</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Website Visitor De-anonymizer</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Match anonymous website visits to companies with a reverse IP lookup, filter out internet providers and VPNs, score the pages they read, match the company to your account list, and alert the owner in real time when a target account is in buying mode.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/website-visitor-deanonymizer.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/website-visitor-deanonymizer/SKILL.md" download="website-visitor-deanonymizer-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-research-agent" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">2 Enrich</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">09</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Research Agent</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Build an account research agent that reads annual reports, podcast transcripts and hiring pages, writes a short brief where every claim carries a source and a quote, and checks each quote against the saved source before anyone reads the brief.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/research-agent.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/research-agent/SKILL.md" download="research-agent-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-tam-builder" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">3 Decide who</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">10</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">TAM Builder</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Size and build your addressable market from the ground up: start from your best customers, find lookalikes in a company universe, remove accounts you should never contact, and measure how much of the market you actually have contacts for.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/tam-builder.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/tam-builder/SKILL.md" download="tam-builder-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-champion-tracker" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">1 Detect</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">11</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Champion Tracker</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Keep track of the people who used, bought or loved your product, notice when they move to a new company, rank the move by how well the new company fits, map warm introductions, and trigger a timely, human re-engagement.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/champion-tracker.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/champion-tracker/SKILL.md" download="champion-tracker-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-deliverability-monitor" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">5 Reach</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">12</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Deliverability Monitor</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Watch bounce and spam-complaint rates for every inbox and domain, warn early, pause an inbox automatically when it crosses your limit, and keep a plain domain health dashboard that anyone on the team can read.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/deliverability-monitor.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/deliverability-monitor/SKILL.md" download="deliverability-monitor-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-multi-channel-orchestrator" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">5 Reach</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">13</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Multi-Channel Orchestrator</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Run one sequence across email, LinkedIn and calls so each person gets one coordinated touch at a time, and a reply, bounce, opt-out or booked meeting on any channel stops everything else, including for the rest of that account.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/multi-channel-orchestrator.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/multi-channel-orchestrator/SKILL.md" download="multi-channel-orchestrator-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-attribution-ledger" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">7 Learn</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">14</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Attribution Ledger</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Keep one ledger of every touch, stitch the touches to accounts and opportunities, credit pipeline to the touch that led to the first meeting, and report cost per opportunity by campaign, with the rules written down so nobody argues about the numbers.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/attribution-ledger.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/attribution-ledger/SKILL.md" download="attribution-ledger-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+            <article id="gtm-experiment-harness" style="border: 1px solid #E9E9E7; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+                <span style="background: #F1F1EF; color: #4A4945; border-radius: 4px; padding: 1px 8px; font-size: 12px">7 Learn</span>
+                <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #6F6E69">15</span>
+              </div>
+              <h2 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">Experiment Harness</h2>
+              <p style="margin: 0; font-size: 14px; color: #4A4945; flex: 1 1 auto">Run fair tests on outreach and lifecycle programs: assign people to A/B cohorts and a holdout in a way that cannot be gamed, size the test before you start, check the split is healthy, and call a winner only when the statistics support it.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <a class="btn" href="/workflows/experiment-harness.zip" download="" style="display: flex; align-items: center; gap: 6px; min-height: 40px; text-decoration: none; padding: 0 12px; border: 1px solid #D5D4D0; border-radius: 6px; background: #FFFFFF; color: #37352F; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11" /><path d="M7.5 11l4.5 4.5 4.5-4.5" /><path d="M5 20h14" /></svg><span>Download</span></a>
+                <a href="/workflows/experiment-harness/SKILL.md" download="experiment-harness-SKILL.md" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; color: #4A4945; font-size: 13px; font-weight: 500">Skill file only</a>
+              </div>
+            </article>
+          
+        </div>
+        <section aria-label="Get new workflows" style="background: #F7F7F5; border-radius: 8px; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+          <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px">
+            <h2 style="margin: 0; font-size: 18px; font-weight: 600">Get the next one when it ships</h2>
+            <p style="margin: 0; font-size: 14px; color: #4A4945">I post new workflows on LinkedIn first.</p>
+          </div>
+          <a class="btn" href="https://www.linkedin.com/in/amit-vijay-sonawane/" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 6px; background: #0B6E99; color: #FFFFFF; font-size: 15px; font-weight: 600; text-decoration: none">Follow on LinkedIn</a>
+        </section>
+      </div>
+    </section>
+
     <section hidden data-page="about">
       <div style="max-width: 820px; margin: 0 auto; padding: 56px 24px 96px; display: flex; flex-direction: column; gap: 36px">
         <header style="display: flex; flex-direction: column; gap: 10px">
@@ -1007,8 +1312,8 @@ a.btn:hover{filter:brightness(.95)}
 
 <script>
 (function () {
-  var labels = { home: 'Home', work: 'Work and results', builds: 'Things I build', flows: 'Steal my workflows', about: 'Trajectory', contact: 'Contact', book: 'Free growth audit', send: 'Send me the problem' };
-  var titles = { home: 'Amit Sonawane · Growth', work: 'Work and results · Amit Sonawane', builds: 'Things I build · Amit Sonawane', flows: 'Steal my workflows · Amit Sonawane', about: 'Trajectory · Amit Sonawane', contact: 'Contact · Amit Sonawane', book: 'Free growth audit · Amit Sonawane', send: 'Send me the problem · Amit Sonawane' };
+  var labels = { home: 'Home', work: 'Work and results', builds: 'Things I build', flows: 'Steal my workflows', gtm: 'GTM engineering', about: 'Trajectory', contact: 'Contact', book: 'Free growth audit', send: 'Send me the problem' };
+  var titles = { home: 'Amit Sonawane · Growth', work: 'Work and results · Amit Sonawane', builds: 'Things I build · Amit Sonawane', flows: 'Steal my workflows · Amit Sonawane', gtm: 'GTM engineering · Amit Sonawane', about: 'Trajectory · Amit Sonawane', contact: 'Contact · Amit Sonawane', book: 'Free growth audit · Amit Sonawane', send: 'Send me the problem · Amit Sonawane' };
   var pages = document.querySelectorAll('section[data-page]');
   var crumb = document.querySelector('main > div:first-child span[style*="color: #37352F"]');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1061,6 +1366,13 @@ a.btn:hover{filter:brightness(.95)}
       e.preventDefault();
       var id = t.getAttribute('data-go');
       if (location.hash === '#' + id) show(id); else location.hash = id;
+      return;
+    }
+    var sc = e.target.closest('[data-scroll]');
+    if (sc) {
+      e.preventDefault();
+      var tgt = document.getElementById(sc.getAttribute('data-scroll'));
+      if (tgt) tgt.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
       return;
     }
     var r = e.target.closest('[data-action="replay"]');
